@@ -118,3 +118,13 @@ slide already argues *method* (Lab register, system slides).
 | 11 | Magnifier, pencil, wrench | Tools plus inspection, the Lab kit |
 
 Colorways for `icons-grid` and `new-icons`: `color-01` lime (#C8FF29) · `color-02` lime alt (legacy) · `color-03` white · `color-04` black.
+
+## `greek/` -- letters for diagram nodes
+
+| File | Subject | Use |
+|---|---|---|
+| `gamma` | Greek gamma | Names a node or a variable in a diagram |
+| `sigma` | Greek sigma | Names a node or a variable in a diagram |
+| `phi` | Greek phi | Names a node or a variable in a diagram |
+
+The word it stands for is always written beside the letter. These letters are not topic icons: they never go on a cover or a divider. Folders: `negro/` for Paper, `blanco/` for Obsidian or a black node, `svg/` for the sources. Construction and rules in `greek/README.md`.

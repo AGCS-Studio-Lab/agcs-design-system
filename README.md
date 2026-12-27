@@ -241,6 +241,7 @@ The brand now ships its **own proprietary icon library**: hand-drawn line icons 
 | `assets/icons/alxgdo/` | **The main set -- 34 line icons** (flask, eye, gear, binoculars, telescope, lightbulb, charts, checkboxes, arrows...). Colorway folders: `negro/`, `blanco/`, `verde1/` (**= Lime #C8FF29**, recolored from #BEFF3A on 2026-08-27), `verde2/` (#C0E234, legacy), `verde3/` (#88B04B, legacy). Files `01.png`-`34.png`, plus `animation.gif`. |
 | `assets/icons/icons-grid/` | 16-icon subset drawn over the visible construction grid. `color-01/` + `color-02/` (lime variants), `color-03/` (white), `color-04/` (black). |
 | `assets/icons/new-icons/` | 11 newer icons (brain, gauge, growth, kite/diamond, fast-forward, tools). Same 4 colorway folders. |
+| `assets/icons/greek/` | **3 Greek letters for diagram nodes** (gamma, sigma, phi), drawn on the library grid with a 2-module stroke. `negro/`, `blanco/` and `svg/`. Rules in `assets/icons/greek/README.md`. |
 | `assets/icons/grid-templates/` | The 14 icon-construction grids + `principal.png`, in `black/` and `white/`. Reference material for drawing new icons -- not for use on slides. |
 | `assets/icons/_source/ICONOS.pdf` | Source sheet for the construction grids. (The editable `ICONOS.ai` lives outside this project -- the platform rejects `.ai` uploads.) |
 
